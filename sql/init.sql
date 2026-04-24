@@ -1,0 +1,7 @@
+DROP TABLE IF EXISTS links;
+
+CREATE TABLE links (
+   id SERIAL PRIMARY KEY,
+   short_url VARCHAR NOT NULL,
+   full_url VARCHAR NOT NULL
+);
